@@ -22,7 +22,7 @@ body {
 
 .card img {
 	width: 200px;
-	border-radius: 10px;
+	border-radius: 50%;
 }
 
 .info {
